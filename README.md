@@ -1,1 +1,0 @@
-# herfa_legal
